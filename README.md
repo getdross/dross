@@ -4,7 +4,7 @@ Public release archives for Yosr Dross (`dross`), the developer disk cleaner for
 
 This repository holds compiled macOS archives. It does not contain the source.
 
-v0.7.0 is macOS. The Homebrew formula installs the Apple Silicon archive on Apple Silicon and the Intel archive on Intel. Deletion moves files to the Trash unless permanent deletion is chosen explicitly. It covers JVM (Maven, Gradle) and .NET project artifacts, the `maven`, `gradle`, and `nuget` caches, Docker Desktop, OrbStack, Colima, and Podman (sized; safe leftovers pruned ask-first through each runtime's own CLI), Git repositories (`.git` size, ask-first `git gc` / LFS prune / worktree prune; read-only branch report), local AI model caches (Ollama, Hugging Face, LM Studio sized per model; Ollama and Hugging Face cleaned per model ask-first through each tool's own CLI), and Xcode simulators, DeviceSupport, CoreSimulator caches, Homebrew, and Go module/build caches (sized per device, version, or cache; Shutdown simulators, DeviceSupport folders, and Go caches cleaned ask-first; Homebrew and CoreSimulator caches stay size-only).
+v0.7.1 is macOS. The Homebrew formula installs the Apple Silicon archive on Apple Silicon and the Intel archive on Intel. Deletion moves files to the Trash unless permanent deletion is chosen explicitly. It covers JVM (Maven, Gradle) and .NET project artifacts, the `maven`, `gradle`, and `nuget` caches, Docker Desktop, OrbStack, Colima, and Podman (sized; safe leftovers pruned ask-first through each runtime's own CLI), Git repositories (`.git` size, ask-first `git gc` / LFS prune / worktree prune; read-only branch report), local AI model caches (Ollama, Hugging Face, LM Studio sized per model; Ollama and Hugging Face cleaned per model ask-first through each tool's own CLI), and Xcode simulators, DeviceSupport, CoreSimulator caches, Homebrew, and Go module/build caches (sized per device, version, or cache; Shutdown simulators, DeviceSupport folders, and Go caches cleaned ask-first; Homebrew and CoreSimulator caches stay size-only).
 
 ```sh
 brew tap getdross/tap
@@ -22,7 +22,7 @@ Website: <https://dross.yosr.ai>
 | Apple Silicon | `dross-cli-aarch64-apple-darwin.tar.xz` |
 | Intel | `dross-cli-x86_64-apple-darwin.tar.xz` |
 
-Both files are on the [v0.7.0 release](https://github.com/getdross/dross/releases/tag/v0.7.0). Each archive includes the `LICENSE`.
+Both files are on the [v0.7.1 release](https://github.com/getdross/dross/releases/tag/v0.7.1). Each archive includes the `LICENSE`.
 
 License: [Yosr Dross License](https://dross.yosr.ai/trust/). Free to use; the source is private.
 
